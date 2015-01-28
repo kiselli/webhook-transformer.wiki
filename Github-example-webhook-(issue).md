@@ -1,6 +1,5 @@
 ```json
-{ 
-'{"object_kind":"issue",
+{"object_kind":"issue",
 "object_attributes":{
    "id":146,
    "title":"asd",
@@ -16,4 +15,4 @@
    "state":"opened",
    "iid":2,
    "url":"http://git.dev.intern/oliver/test-webhook/issues/2","action":"open"}
-}': '' }```
+}```
