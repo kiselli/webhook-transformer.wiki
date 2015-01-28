@@ -1,3 +1,5 @@
+Data is incomming as POST with JSON as POSTDATA
+
 ```json
 {"object_kind":"issue",
 "object_attributes":{
