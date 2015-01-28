@@ -6,3 +6,4 @@
 - [ ] JSON format outgoing
 - [ ] payload in POSTDATA incomming 
 - [ ] payload in POSTDATA outcomming
+- [ ] mark fields as required or optional, set a default value(optional)
