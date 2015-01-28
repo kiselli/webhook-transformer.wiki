@@ -1,3 +1,4 @@
+Outgoing as POST with JSON in POSTDATA
 ```json
 {
 "channel": "#test", 
